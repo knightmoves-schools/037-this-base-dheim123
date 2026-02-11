@@ -1,24 +1,25 @@
-﻿namespace knightmoves;
+namespace knightmoves;
 
-public class Person : Taxable{
+public class Person : Taxable {
    private string firstName;
    private string lastName;
 
-   public Person(string firstName, string lastName){
-      //Add your code here
+   public Person(string firstName, string lastName) {
+      this.firstName = firstName;
+      this.lastName = lastName;
    }
-   public string FullName(){
+
+   public string FullName() {
       return $"{firstName} {lastName}";
    }
 
-   public string LookUpId(){
-      return ""; //Add your code here
+   public string LookUpId() {
+      return LookupTaxId(); 
    }
 }
 
-public class Taxable{
-
-   public string LookupTaxId(){
+public class Taxable {
+   public string LookupTaxId() {
       return "testTaxId";
    }
 }
